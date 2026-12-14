@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>近相亲祖母六十俱乐部xxxx_邻里互助社交社群_六旬女性生活兴趣圈</title>
+<meta name="description" content="近相亲祖母六十俱乐部xxxx是面向六十岁左右女性的邻里互助与兴趣社交社群，提供生活分享、公益互助、兴趣课堂与线下聚会等可信赖的温暖服务。">
+<meta name="keywords" content="近相亲祖母六十俱乐部xxxx,邻里互助,六十岁女性,兴趣社群,公益互助">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-2:#1f9a8f;
+  --brand-soft:#e3f4f1;
+  --accent:#d9744b;
+  --accent-soft:#fbe9e1;
+  --ink:#1d2b31;
+  --ink-2:#42555c;
+  --muted:#6b7f86;
+  --line:#d7e3e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(15,111,108,.10);
+  --shadow-lg:0 16px 44px rgba(15,111,108,.16);
+  --max:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem;}
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
+}
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.16rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:inline-flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  flex:0 0 auto;
+}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand-soft);color:var(--brand);
+  border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;font-size:.92rem;font-weight:600;
+}
+.nav-toggle .bars{display:inline-flex;flex-direction:column;gap:3px;}
+.nav-toggle .bars span{display:block;width:16px;height:2px;background:var(--brand);border-radius:2px;}
+.main-nav{width:100%;display:none;}
+.main-nav.open{display:block;}
+.main-nav ul{
+  list-style:none;margin:.4rem 0 .7rem;padding:0;
+  display:flex;flex-direction:column;gap:.2rem;
+}
+.main-nav a{
+  display:block;padding:.55rem .7rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+@media (min-width:900px){
+  .nav-toggle{display:none;}
+  .main-nav{display:block;width:auto;margin-left:auto;}
+  .main-nav ul{flex-direction:row;gap:.15rem;margin:0;align-items:center;}
+  .main-nav a{padding:.5rem .78rem;}
+}
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 400px at 85% -10%,rgba(31,154,143,.22),transparent 65%),
+    radial-gradient(800px 380px at 5% 110%,rgba(217,116,75,.16),transparent 60%),
+    linear-gradient(180deg,#f2fbf9,#f6faf9);
+  padding:3rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:1fr;align-items:center;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--card);border:1px solid var(--line);
+  color:var(--brand);font-size:.82rem;font-weight:700;
+  padding:.3rem .8rem;border-radius:999px;box-shadow:var(--shadow);
+}
+.hero-badge::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--brand-2);}
+h1{
+  font-size:clamp(1.65rem,4.4vw,2.7rem);
+  line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.03rem;color:var(--ink-2);max-width:36rem;margin:0 0 1.4rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover,.btn-primary:focus-visible{background:#0b5c59;color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:var(--card);color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.7);background:var(--card);
+}
+.hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/11;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.6rem;
+  list-style:none;padding:0;
+}
+.hero-stats li{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.7rem .9rem;
+}
+.hero-stats strong{display:block;color:var(--brand);font-size:1.2rem;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--muted);}
+@media (min-width:768px){
+  .hero{padding:4rem 0 3.2rem;}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:2.6rem;}
+  .hero-stats{grid-template-columns:repeat(4,1fr);}
+}
+/* ---------- Section base ---------- */
+section{padding:2.8rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.12em;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.32rem,2.8vw,1.85rem);line-height:1.35;margin:.2rem 0 .7rem;}
+h3{font-size:1.08rem;margin:0 0 .45rem;line-height:1.45;}
+.section-head p{margin:0;color:var(--ink-2);}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+/* ---------- Cards ---------- */
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr;}
+@media (min-width:640px){.grid.cols-2,.grid.cols-3{grid-template-columns:repeat(2,1fr);}}
+@media (min-width:960px){.grid.cols-3{grid-template-columns:repeat(3,1fr);}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:0 2px 10px rgba(15,111,108,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:rgba(31,154,143,.45);
+}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:800;color:var(--brand);
+  background:var(--brand-soft);border-radius:999px;padding:.16rem .6rem;margin-bottom:.6rem;
+}
+.card p{margin:.35rem 0 0;color:var(--ink-2);font-size:.94rem;}
+.card .meta{margin-top:auto;padding-top:.8rem;font-size:.8rem;color:var(--muted);}
+/* ---------- Feature list ---------- */
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;display:flex;gap:.95rem;align-items:flex-start;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.feature .icon{
+  flex:0 0 auto;width:2.6rem;height:2.6rem;border-radius:12px;
+  display:grid;place-items:center;font-size:1.15rem;font-weight:800;
+  background:var(--brand-soft);color:var(--brand);
+}
+.feature p{margin:.2rem 0 0;color:var(--ink-2);font-size:.93rem;}
+/* ---------- Filter / search ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;
+}
+.search-box{display:flex;flex:1 1 16rem;min-width:0;gap:.5rem;}
+.search-box input{
+  flex:1 1 auto;min-width:0;padding:.62rem .9rem;font-size:.95rem;
+  border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#8ba0a6;}
+.chip-row{display:flex;flex-wrap:wrap;gap:.45rem;width:100%;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .85rem;font-size:.86rem;font-weight:600;
+  transition:background .16s ease,color .16s ease,border-color .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-count{font-size:.85rem;color:var(--muted);margin:0 0 1rem;}
+.empty-note{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  background:var(--card);color:var(--ink-2);text-align:center;
+}
+.empty-note.show{display:block;}
+/* ---------- Story / split ---------- */
+.split{display:grid;gap:1.6rem;align-items:center;}
+@media (min-width:900px){
+  .split{grid-template-columns:1fr 1fr;gap:2.4rem;}
+  .split.rev .split-media{order:2;}
+}
+.split-media{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+.split-media img{width:100%;object-fit:cover;aspect-ratio:4/3;}
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .sign{flex:0 0 auto;color:var(--brand);font-size:1.15rem;line-height:1;transition:transform .2s ease;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);}
+.faq-a p{margin:0;padding:0 1.1rem 1rem;font-size:.93rem;}
+/* ---------- Interaction buttons ---------- */
+.action-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:10px;padding:.45rem .85rem;font-size:.88rem;font-weight:600;
+  transition:background .16s ease,color .16s ease,border-color .16s ease,transform .16s ease;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px);}
+.act-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#a94c25;}
+/* ---------- Timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.35rem 1.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.68rem;top:.45rem;
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:2px solid var(--brand-2);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.04em;}
+.timeline h3{margin:.1rem 0 .3rem;font-size:1rem;}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2);}
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#0b5c59 60%,#134e4c);
+  color:#eaf7f5;border-radius:var(--radius);padding:2rem 1.4rem;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#d5ece9;margin:0 0 1.1rem;}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+/* ---------- Footer ---------- */
+.site-footer{
+  background:#10302f;color:#bcd6d2;padding:2.4rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+@media (min-width:768px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr;}}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .6rem;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#bcd6d2;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;}
+.site-footer a{color:#d8ebe8;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#93b3ae;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;
+}
+/* ---------- Toast & Modal & Top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.68rem 1.15rem;border-radius:10px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:120;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,48,47,.55);z-index:110;
+  display:none;align-items:center;justify-content:center;padding:1.1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;
+  padding:1.4rem 1.4rem 1.2rem;box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal p{color:var(--ink-2);font-size:.93rem;}
+.modal .btn{margin-top:.5rem;}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:100;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);
+  font-size:1.05rem;font-weight:800;box-shadow:var(--shadow);
+  display:none;place-items:center;
+}
+.to-top.show{display:grid;}
+.to-top:hover{background:var(--brand-soft);}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>近相亲祖母六十俱乐部xxxx</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      导航
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于社群</a></li>
+        <li><a href="#activities">活动栏目</a></li>
+        <li><a href="#stories">邻里故事</a></li>
+        <li><a href="#guide">参与指南</a></li>
+        <li><a href="#news">近期资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">六十岁女性的邻里互助与兴趣社交</span>
+        <h1 id="heroTitle">让 <em>近相亲祖母六十俱乐部xxxx</em> 成为您身边的温暖邻里</h1>
+        <p class="lead">
+          近相亲祖母六十俱乐部xxxx以“就近相识、以趣相亲”为核心理念，为六十岁左右的女性搭建一个真实、可信、有温度的社区。在这里，您可以找到同小区的散步伙伴、兴趣课堂的同学，也能在需要的时候得到邻里的一句问候和一次搭手。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">申请加入社群</a>
+          <a class="btn btn-ghost" href="#activities">浏览活动栏目</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>38</strong><span>覆盖社区</span></li>
+          <li><strong>1200+</strong><span>活跃成员</span></li>
+          <li><strong>260</strong><span>年度活动场次</span></li>
+          <li><strong>4.9</strong><span>成员满意度</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1000&q=80"
+             alt="近相亲祖母六十俱乐部xxxx 的六十岁女性成员在社区活动室一起交流手作心得" loading="eager" width="1000" height="688">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">关于我们</span>
+        <h2 id="aboutTitle">近相亲祖母六十俱乐部xxxx，把“认识的邻居”变多一点点</h2>
+        <p>我们相信，六十岁不是生活的收尾，而是重新安排时间、重新认识邻里的开始。近相亲祖母六十俱乐部xxxx把社群做成一本随手可翻的邻里名录，让每一次相识都有去处。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <span class="tag">就近相识</span>
+          <h3>以社区为单位的小圈子</h3>
+          <p>按步行十五分钟的范围组建兴趣小组，成员之间彼此熟悉，聚会不必长途奔波。近相亲祖母六十俱乐部xxxx坚持小组规模不超过二十人，让每个人都记得住邻居的名字。</p>
+          <div class="meta">小组覆盖：东湖、锦绣、清和、望江等社区</div>
+        </article>
+        <article class="card">
+          <span class="tag">以趣相亲</span>
+          <h3>兴趣先行的相处方式</h3>
+          <p>书法、合唱、烘焙、园艺、手机摄影与城市漫步，六类固定兴趣方向常年开放。成员先因为共同的爱好走到一起，再慢慢成为可以互相托付钥匙的关系。</p>
+          <div class="meta">每周固定活动 12 场，节假日加场</div>
+        </article>
+        <article class="card">
+          <span class="tag">互助守望</span>
+          <h3>邻里互助的日常机制</h3>
+          <p>志愿者轮值表、代买菜联络群与就医陪同名单三线并行，让互助变成可持续的日常，而不仅仅是一次热心。近相亲祖母六十俱乐部xxxx为每一次互助记录回访。</p>
+          <div class="meta">年度互助记录超过 900 次</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="activities" class="alt-bg" aria-labelledby="activitiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">活动栏目</span>
+        <h2 id="activitiesTitle">按兴趣找到同行的人</h2>
+        <p>以下是近期开放报名的活动栏目，可按类别筛选或直接搜索关键词。每一场活动都由社群成员自发组织，并有志愿者协助现场。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="activitySearch">搜索活动栏目</label>
+          <input id="activitySearch" type="search" placeholder="搜索活动，例如 合唱、园艺、手机摄影" autocomplete="off">
+        </div>
+        <div class="chip-row" role="group" aria-label="活动类别筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="兴趣课堂" aria-pressed="false">兴趣课堂</button>
+          <button class="chip" data-cat="户外漫步" aria-pressed="false">户外漫步</button>
+          <button class="chip" data-cat="公益互助" aria-pressed="false">公益互助</button>
+          <button class="chip" data-cat="生活分享" aria-pressed="false">生活分享</button>
+        </div>
+      </div>
+      <p class="filter-count" id="filterCount" aria-live="polite">共 6 个活动栏目</p>
+
+      <div class="grid cols-3" id="activityGrid">
+        <article class="card" data-cat="兴趣课堂" data-title="合唱 声乐 兴趣课堂">
+          <span class="tag">兴趣课堂</span>
+          <h3>邻里合唱小组：从气息开始</h3>
+          <p>每周二上午在清和社区活动室排练，从基础气息练习到两声部合唱，零基础也能跟上。近相亲祖母六十俱乐部xxxx为小组准备了乐谱与伴奏设备，练完一起喝杯茶。</p>
+          <div class="meta">周二 09:30 · 清和社区 · 名额 18 人</div>
+        </article>
+        <article class="card" data-cat="户外漫步" data-title="城市漫步 公园 散步">
+          <span class="tag">户外漫步</span>
+          <h3>城市漫步：沿河的三公里</h3>
+          <p>沿滨河绿道步行三公里，配速以聊天为准，途中有两处休息点。队伍的领走志愿者熟悉沿线洗手间与长椅位置，走不动随时可以提前折返。</p>
+          <div class="meta">周四 08:00 · 滨河绿道入口 · 名额 24 人</div>
+        </article>
+        <article class="card" data-cat="公益互助" data-title="互助 陪诊 志愿服务">
+          <span class="tag">公益互助</span>
+          <h3>陪诊志愿者排班说明会</h3>
+          <p>面向愿意参与陪诊的成员讲解排班规则、沟通话术与注意事项。参与过三次陪诊的成员会现场分享经验，新加入的成员可以先旁听再决定。</p>
+          <div class="meta">周五 14:00 · 东湖社区服务站 · 名额 30 人</div>
+        </article>
+        <article class="card" data-cat="兴趣课堂" data-title="手机摄影 短视频 课堂">
+          <span class="tag">兴趣课堂</span>
+          <h3>手机摄影：把日子拍清楚</h3>
+          <p>从对焦、曝光、构图讲起，用手机记录孙辈的生日、楼下的花和每一次聚会。课程安排两次外拍，作业自愿提交，老师逐一给建议。</p>
+          <div class="meta">周六 10:00 · 望江文化室 · 名额 20 人</div>
+        </article>
+        <article class="card" data-cat="生活分享" data-title="家常菜 烘焙 分享会">
+          <span class="tag">生活分享</span>
+          <h3>家常菜分享会：一菜一故事</h3>
+          <p>每人带一道自己拿手的家常菜，讲三分钟背后的故事。近相亲祖母六十俱乐部xxxx会整理成简易菜谱册，供新成员照着做、照着学。</p>
+          <div class="meta">每月第二个周日 · 锦绣社区食堂 · 名额 16 人</div>
+        </article>
+        <article class="card" data-cat="户外漫步" data-title="园艺 绿植 交流">
+          <span class="tag">生活分享</span>
+          <h3>窗台园艺交流：绿植养护答疑</h3>
+          <p>围绕阳台常见植物的浇水、换盆与越冬展开交流，成员可带一盆状态不佳的绿植到现场请人帮忙诊断，也可以交换扦插小苗。</p>
+          <div class="meta">周三 15:00 · 社区花园角 · 名额 20 人</div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的活动栏目，试试更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">邻里故事</span>
+        <h2 id="storiesTitle">她们在近相亲祖母六十俱乐部xxxx里的日常</h2>
+        <p>故事都来自社群成员的日常记录，篇幅不长，却常常让人想起自己楼下那位爱打招呼的邻居。</p>
+      </div>
+
+      <div class="split">
+        <figure class="split-media">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=900&q=80"
+               alt="近相亲祖母六十俱乐部xxxx 的成员在社区花园一起整理绿植盆栽" loading="lazy" width="900" height="675">
+        </figure>
+        <div>
+          <h3>一把钥匙，托付了整整四年</h3>
+          <p>来自锦绣社区的李阿姨和 neighbor 王阿姨因为一次园艺活动认识。后来王阿姨外出探亲，把家里的钥匙留给了李阿姨，托她照看窗台的兰花。四年过去，两家的钥匙夹上还是彼此的名字。</p>
+          <p>在近相亲祖母六十俱乐部xxxx，这样的托付并不稀奇。社群不鼓励把关系拔高成口号，而是让见面、聊天、搭手这些小事自然发生，久了就有分量。</p>
+          <article class="card" aria-label="故事互动">
+            <h3>你也有这样的邻居吗？</h3>
+            <p>如果愿意，把故事写下来分享给更多人。我们会在征得同意后整理发布，并为作者保留署名。</p>
+            <div class="action-row">
+              <button class="act-btn" data-like aria-pressed="false">👍 喜欢 <span class="like-num">128</span></button>
+              <button class="act-btn" data-save aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn" data-copy>🔗 复制链接</button>
+              <button class="act-btn" data-share>📣 分享提示</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="grid cols-2" style="margin-top:2rem;">
+        <article class="card">
+          <span class="tag">兴趣课堂</span>
+          <h3>合唱团里找回的第二声部</h3>
+          <p>张阿姨退休后一度不太愿意出门，被邻居拉进合唱小组后，每周二上午成了她最期待的时间。她说，唱不准也没关系，重要的是有人等你到场。</p>
+        </article>
+        <article class="card">
+          <span class="tag">公益互助</span>
+          <h3>陪诊名单上的第六个人</h3>
+          <p>一次普通的复查，志愿者陈阿姨陪着排队、取药、记录医嘱。她说自己只是把别人帮过她的事，往后传了一手。这样的传递在近相亲祖母六十俱乐部xxxx每周都在发生。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">参与指南</span>
+        <h2 id="guideTitle">从第一次露面，到成为熟面孔</h2>
+        <p>加入近相亲祖母六十俱乐部xxxx没有复杂门槛，按下面四步走，通常两周内就能参加第一次活动。</p>
+      </div>
+      <div class="grid cols-2">
+        <div class="feature">
+          <span class="icon" aria-hidden="true">1</span>
+          <div>
+            <h3>填写基本信息</h3>
+            <p>说明所在社区、可参与的时间段与感兴趣的类别。信息仅用于分组联络，不对外公开，成员可以随时申请更正或删除。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="icon" aria-hidden="true">2</span>
+          <div>
+            <h3>参加一次开放日</h3>
+            <p>每月第一个周六上午的开放日无需预约，来喝茶、看看活动照片、和志愿者聊几句，觉得合适再决定是否加入。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="icon" aria-hidden="true">3</span>
+          <div>
+            <h3>进入就近小组</h3>
+            <p>按步行十五分钟范围分配小组，小组联络人会提前一通电话，说明第一次见面的时间地点，不让新成员落单。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="icon" aria-hidden="true">4</span>
+          <div>
+            <h3>参与并留下记录</h3>
+            <p>每次活动由志愿者记录出勤与互助事项，成员可在季度茶话会上回看，也能提出改进建议。</p>
+          </div>
+        </div>
+      </div>
+      <div class="action-row">
+        <button class="act-btn" data-modal="joinModal">📝 查看加入说明</button>
+        <button class="act-btn" data-modal="authorModal">👤 了解志愿者团队</button>
+        <button class="act-btn" data-copy>🔗 复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">近期资讯</span>
+        <h2 id="newsTitle">社群近况与安排</h2>
+        <p>记录近相亲祖母六十俱乐部xxxx近期的活动安排与互助进展，方便成员与家属了解。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>冬季陪诊志愿者完成新一轮排班</h3>
+          <p>覆盖东湖、锦绣、清和三个社区，共 26 名志愿者参与轮值，排班表已在各服务站点张贴。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-16">2026 年 11 月 16 日</time>
+          <h3>手机摄影课程第二期结课</h3>
+          <p>18 名成员完成课程，提交作业 52 份，优秀作品将在社区公告栏与线上相册同步展示。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>邻里合唱小组完成秋季汇演</h3>
+          <p>两首曲目，四十分钟，台下坐满了家属与邻居。演出视频由成员自行拍摄并整理归档。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+          <h3>家常菜分享会整理出第一版菜谱册</h3>
+          <p>收录 22 道家常菜与背后的故事，纸质版在社区食堂取阅，电子版由成员在群内分享。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">常见问题</span>
+        <h2 id="faqTitle">加入前，您可能想知道</h2>
+        <p>以下问题整理自开放日现场与电话咨询，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">加入近相亲祖母六十俱乐部xxxx需要缴费吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>基础活动与互助服务免费参加；部分需要材料费的活动（如烘焙、园艺换盆）按实际成本分摊，并在报名页提前写明金额，不做强制捆绑。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">年龄不符或尚未退休可以参加吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>社群以六十岁左右女性为主要服务对象，也欢迎临近退休的居民参与兴趣课堂。公益互助类志愿服务对年龄不作硬性限制，以现场岗位安排为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">个人信息会被公开吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不会。姓名、联系方式与住址仅在所属小组内部由联络人掌握，用于活动通知与互助联络。成员可随时申请更正或删除登记信息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何报名一场具体活动？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先在本页活动栏目找到对应活动，再通过开放日现场登记或联系所在小组联络人报名。名额满员后会安排候补并在活动前一天通知。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">家属可以陪同参加吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>欢迎家属陪同首次参加，熟悉之后可自行决定。陪诊、代买等互助服务鼓励家属知情，以便形成更稳妥的照护沟通。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="joinTitle">下一步，来开放日坐一坐</h2>
+        <p>每月第一个周六上午九点半，四个社区服务点同时开放。带上您想聊的话题，或者只是来看看，都很好。近相亲祖母六十俱乐部xxxx相信，认识一位邻居，往往就从一次短短的见面开始。</p>
+        <div class="action-row">
+          <button class="btn btn-ghost" data-modal="joinModal">查看加入流程</button>
+          <button class="btn btn-ghost" data-share>分享给朋友</button>
+          <button class="btn btn-ghost" data-copy>复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>近相亲祖母六十俱乐部xxxx</h3>
+        <p>面向六十岁左右女性的邻里互助与兴趣社交社群，以就近相识、以趣相亲，让每一次见面都有去处。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于社群</a></li>
+          <li><a href="#activities">活动栏目</a></li>
+          <li><a href="#stories">邻里故事</a></li>
+          <li><a href="#guide">参与指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务点：东湖、锦绣、清和、望江社区</li>
+          <li>开放日：每月第一个周六 09:30</li>
+          <li>联络邮箱：<a href="mailto:hello@example.com">hello@example.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 近相亲祖母六十俱乐部xxxx · 内容仅用于社群介绍</span>
+      <span>以邻为伴，以趣相亲</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">说明</h3>
+    <div id="modalBody"></div>
+    <button class="btn btn-primary" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"近相亲祖母六十俱乐部xxxx",
+  "url":"https://www.example.com/",
+  "description":"面向六十岁左右女性的邻里互助与兴趣社交社群，提供兴趣课堂、户外漫步、公益互助与生活分享活动。",
+  "foundingDate":"2022-04-16",
+  "email":"hello@example.com",
+  "areaServed":"东湖、锦绣、清和、望江等社区",
+  "sameAs":["https://www.example.com/"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('activitySearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#activityGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var filterCount = document.getElementById('filterCount');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentCat === 'all' || cat === currentCat);
+      var okText = (q === '' || text.indexOf(q) !== -1);
+      var ok = okCat && okText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+    filterCount.textContent = '共 ' + shown + ' 个活动栏目';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 3. 点赞数字变化 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        numEl.textContent = String(n - 1);
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      }else{
+        numEl.textContent = String(n + 1);
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+        showToast('感谢您的喜欢');
+      }
+    });
+  });
+
+  /* 4. 收藏状态切换 */
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏到本地');
+      }
+    });
+  });
+
+  /* 5. 复制链接 Toast */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* 6. 分享提示 */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({ title: document.title, url: url }).catch(function(){});
+      }else{
+        showToast('可复制页面链接，分享给身边的邻居');
+      }
+    });
+  });
+
+  /* 7. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 8. 作者/加入信息弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var modalContent = {
+    joinModal: {
+      title: '加入流程说明',
+      body: '<p>第一步，通过开放日现场登记或小组联络人报名，填写所在社区与可参与时间。第二步，参加一次无需预约的开放日。第三步，进入步行十五分钟范围内的就近小组。第四步，参与活动并由志愿者记录出勤。</p><p>基础活动与互助服务免费，材料类活动按成本分摊并提前公示。</p>'
+    },
+    authorModal: {
+      title: '志愿者团队',
+      body: '<p>志愿者由社群成员自愿担任，负责小组联络、活动记录、陪诊排班与现场协助。每季度进行一次轮换与回访，确保互助事项有人跟进。</p><p>如您愿意参与，可在开放日向联络人说明可承担的时间段与事项。</p>'
+    }
+  };
+  function openModal(key){
+    var data = modalContent[key];
+    if(!data) return;
+    modalTitle.textContent = data.title;
+    modalBody.innerHTML = data.body;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.getAttribute('data-modal'));
+    });
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){
+      modalMask.classList.remove('show');
+    }
+  });
+
+  /* 9. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+  </html>
